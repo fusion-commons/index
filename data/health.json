@@ -5,14 +5,14 @@
  },
  "bitbucket.org/gyrokinetics/gs2": {
   "stars": null,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/BLAST-WarpX/warpx": {
-  "stars": 512,
-  "updated": "2026-12-04"
+  "stars": 513,
+  "updated": "2026-12-07"
  },
  "github.com/ComputationalRadiationPhysics/picongpu": {
-  "stars": 804,
+  "stars": 805,
   "updated": "2026-12-03"
  },
  "github.com/D3DEnergetic/FIDASIM": {
@@ -21,7 +21,7 @@
  },
  "github.com/Fusion-Power-Plant-Framework/bluemira": {
   "stars": 117,
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  "github.com/FusionComputingLab/freegsnke": {
   "stars": 102,
@@ -73,7 +73,7 @@
  },
  "github.com/PlasmaControl/DESC": {
   "stars": 179,
-  "updated": "2026-12-05"
+  "updated": "2026-12-07"
  },
  "github.com/PlasmaControl/TearingAvoidance": {
   "stars": 6,
@@ -93,11 +93,11 @@
  },
  "github.com/PrincetonUniversity/STELLOPT": {
   "stars": 129,
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
  },
  "github.com/ProjectTorreyPines/FUSE.jl": {
   "stars": 96,
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  },
  "github.com/SmileiPIC/Smilei": {
   "stars": 463,
@@ -109,7 +109,7 @@
  },
  "github.com/TheodoreWolf/plasmax": {
   "stars": 1,
-  "updated": "2026-11-25"
+  "updated": "2026-12-07"
  },
  "github.com/ToFuProject/tofu": {
   "stars": 90,
@@ -120,20 +120,20 @@
   "updated": "2026-10-06"
  },
  "github.com/ammarhakim/gkylzero": {
-  "stars": 122,
-  "updated": "2026-12-06"
+  "stars": 123,
+  "updated": "2026-12-07"
  },
  "github.com/ascot4fusion/ascot5": {
   "stars": 61,
-  "updated": "2026-11-24"
+  "updated": "2026-12-07"
  },
  "github.com/beam-tracing/Scotty": {
   "stars": 15,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/boutproject/BOUT-dev": {
   "stars": 251,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/boutproject/SD1D": {
   "stars": 23,
@@ -141,7 +141,7 @@
  },
  "github.com/boutproject/hermes-3": {
   "stars": 70,
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  },
  "github.com/cfs-energy/SPARCPublic": {
   "stars": 64,
@@ -157,7 +157,7 @@
  },
  "github.com/chalmersplasmatheory/DREAM": {
   "stars": 51,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/cherab/core": {
   "stars": 49,
@@ -177,7 +177,7 @@
  },
  "github.com/festim-dev/FESTIM": {
   "stars": 140,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/firstlightfusion/mycela": {
   "stars": 0,
@@ -208,7 +208,7 @@
   "updated": "2026-11-23"
  },
  "github.com/google-deepmind/deepmind-research": {
-  "stars": 15339,
+  "stars": 15349,
   "updated": "2026-06-17"
  },
  "github.com/google-deepmind/fusion_surrogates": {
@@ -217,11 +217,11 @@
  },
  "github.com/google-deepmind/torax": {
   "stars": 762,
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  },
  "github.com/gyselax/gyselalibxx": {
   "stars": 57,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/hiddenSymmetries/VMEC2000": {
   "stars": 19,
@@ -233,7 +233,7 @@
  },
  "github.com/hiddenSymmetries/simsopt": {
   "stars": 176,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "github.com/hoppe93/SOFT2": {
   "stars": 11,
@@ -245,14 +245,14 @@
  },
  "github.com/idaholab/TMAP8": {
   "stars": 41,
-  "updated": "2026-12-05"
+  "updated": "2026-12-07"
  },
  "github.com/idaholab/moose": {
-  "stars": 2433,
-  "updated": "2026-12-05"
+  "stars": 2436,
+  "updated": "2026-12-07"
  },
  "github.com/iterorganization/IMAS-Data-Dictionary": {
-  "stars": 72,
+  "stars": 73,
   "updated": "2026-12-02"
  },
  "github.com/iterorganization/IMAS-Python": {
@@ -260,7 +260,7 @@
   "updated": "2026-11-17"
  },
  "github.com/lammps/lammps": {
-  "stars": 3160,
+  "stars": 3162,
   "updated": "2026-12-05"
  },
  "github.com/landreman/pyQSC": {
@@ -276,15 +276,15 @@
   "updated": "2025-06-19"
  },
  "github.com/mfem/mfem": {
-  "stars": 2315,
-  "updated": "2026-12-05"
+  "stars": 2314,
+  "updated": "2026-12-07"
  },
  "github.com/openfusiontoolkit/OpenFUSIONToolkit": {
   "stars": 97,
-  "updated": "2026-12-05"
+  "updated": "2026-12-07"
  },
  "github.com/openmc-dev/openmc": {
-  "stars": 1156,
+  "stars": 1157,
   "updated": "2026-12-02"
  },
  "github.com/osiris-code/osiris": {
@@ -300,8 +300,8 @@
   "updated": "2025-11-05"
  },
  "github.com/plasmapotential/HEAT": {
-  "stars": 90,
-  "updated": "2026-12-06"
+  "stars": 91,
+  "updated": "2026-12-07"
  },
  "github.com/proximafusion/open_stellarator_models": {
   "stars": 35,
@@ -309,7 +309,7 @@
  },
  "github.com/proximafusion/vmecpp": {
   "stars": 256,
-  "updated": "2026-12-03"
+  "updated": "2026-12-07"
  },
  "github.com/pyne/pyne": {
   "stars": 321,
@@ -349,7 +349,7 @@
  },
  "github.com/ukaea/PROCESS": {
   "stars": 76,
-  "updated": "2026-12-04"
+  "updated": "2026-12-07"
  },
  "gitlab.com/foam-for-nuclear/GeN-Foam": {
   "stars": 37,
