@@ -5,7 +5,7 @@
  },
  "bitbucket.org/gyrokinetics/gs2": {
   "stars": null,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/BLAST-WarpX/warpx": {
   "stars": 517,
@@ -24,7 +24,7 @@
   "updated": "2026-12-15"
  },
  "github.com/FusionComputingLab/freegsnke": {
-  "stars": 103,
+  "stars": 104,
   "updated": "2026-12-15"
  },
  "github.com/IRFM/METIS": {
@@ -61,7 +61,7 @@
  },
  "github.com/MIT-PSFC/disruption-py": {
   "stars": 50,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/ORNL-Fusion/PARVMEC": {
   "stars": 26,
@@ -72,8 +72,8 @@
   "updated": "2023-03-13"
  },
  "github.com/PlasmaControl/DESC": {
-  "stars": 179,
-  "updated": "2026-12-15"
+  "stars": 178,
+  "updated": "2026-12-16"
  },
  "github.com/PlasmaControl/TearingAvoidance": {
   "stars": 6,
@@ -97,7 +97,7 @@
  },
  "github.com/ProjectTorreyPines/FUSE.jl": {
   "stars": 97,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/SmileiPIC/Smilei": {
   "stars": 465,
@@ -121,7 +121,7 @@
  },
  "github.com/ammarhakim/gkylzero": {
   "stars": 123,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/ascot4fusion/ascot5": {
   "stars": 64,
@@ -133,7 +133,7 @@
  },
  "github.com/boutproject/BOUT-dev": {
   "stars": 251,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/boutproject/SD1D": {
   "stars": 23,
@@ -141,7 +141,7 @@
  },
  "github.com/boutproject/hermes-3": {
   "stars": 71,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/cfs-energy/SPARCPublic": {
   "stars": 64,
@@ -149,15 +149,15 @@
  },
  "github.com/cfs-energy/cfsem-py": {
   "stars": 21,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/cfs-energy/cfspopcon": {
   "stars": 43,
-  "updated": "2026-12-11"
+  "updated": "2026-12-16"
  },
  "github.com/chalmersplasmatheory/DREAM": {
   "stars": 51,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/cherab/core": {
   "stars": 49,
@@ -177,7 +177,7 @@
  },
  "github.com/festim-dev/FESTIM": {
   "stars": 140,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/firstlightfusion/mycela": {
   "stars": 0,
@@ -193,7 +193,7 @@
  },
  "github.com/fusion-energy/neutronics-workshop": {
   "stars": 209,
-  "updated": "2026-12-08"
+  "updated": "2026-12-16"
  },
  "github.com/fusion-energy/paramak": {
   "stars": 117,
@@ -208,12 +208,12 @@
   "updated": "2026-12-09"
  },
  "github.com/google-deepmind/deepmind-research": {
-  "stars": 15378,
+  "stars": 15380,
   "updated": "2026-06-17"
  },
  "github.com/google-deepmind/fusion_surrogates": {
   "stars": 47,
-  "updated": "2026-11-27"
+  "updated": "2026-12-16"
  },
  "github.com/google-deepmind/torax": {
   "stars": 769,
@@ -221,7 +221,7 @@
  },
  "github.com/gyselax/gyselalibxx": {
   "stars": 57,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/hiddenSymmetries/VMEC2000": {
   "stars": 19,
@@ -245,10 +245,10 @@
  },
  "github.com/idaholab/TMAP8": {
   "stars": 41,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/idaholab/moose": {
-  "stars": 2440,
+  "stars": 2442,
   "updated": "2026-12-16"
  },
  "github.com/iterorganization/IMAS-Data-Dictionary": {
@@ -260,7 +260,7 @@
   "updated": "2026-11-17"
  },
  "github.com/lammps/lammps": {
-  "stars": 3166,
+  "stars": 3167,
   "updated": "2026-12-13"
  },
  "github.com/landreman/pyQSC": {
@@ -276,12 +276,12 @@
   "updated": "2025-06-19"
  },
  "github.com/mfem/mfem": {
-  "stars": 2318,
-  "updated": "2026-12-15"
+  "stars": 2320,
+  "updated": "2026-12-16"
  },
  "github.com/openfusiontoolkit/OpenFUSIONToolkit": {
   "stars": 97,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "github.com/openmc-dev/openmc": {
   "stars": 1162,
@@ -300,7 +300,7 @@
   "updated": "2025-11-05"
  },
  "github.com/plasmapotential/HEAT": {
-  "stars": 91,
+  "stars": 92,
   "updated": "2026-12-07"
  },
  "github.com/proximafusion/open_stellarator_models": {
@@ -361,7 +361,7 @@
  },
  "gitlab.mpcdf.mpg.de/gvec-group/gvec": {
   "stars": 27,
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
  },
  "gitlab.mpcdf.mpg.de/struphy/struphy": {
   "stars": 10,
