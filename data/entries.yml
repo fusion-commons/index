@@ -70,10 +70,10 @@ sections:
             access: Via General Atomics; commonly run through OMFIT
             desc: The standard tokamak equilibrium reconstruction code from General Atomics; commonly run through OMFIT.
           - name: JOREK
-            url: https://www.jorek.eu
-            status: registration
+            url: https://github.com/iterorganization/JOREK
+            status: open
             lang: Fortran
-            access: Via consortium membership at jorek.eu
+            install: source
             desc: Nonlinear extended-MHD code for disruptions, ELMs, and 3D instabilities in divertor tokamaks.
           - name: M3D-C1
             url: https://m3dc1.pppl.gov
