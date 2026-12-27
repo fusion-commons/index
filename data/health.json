@@ -8,7 +8,7 @@
   "updated": "2026-12-21"
  },
  "github.com/BLAST-WarpX/warpx": {
-  "stars": 519,
+  "stars": 520,
   "updated": "2026-12-24"
  },
  "github.com/ComputationalRadiationPhysics/picongpu": {
@@ -49,7 +49,7 @@
  },
  "github.com/LLNL/UEDGE": {
   "stars": 55,
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "github.com/MDSplus/mdsplus": {
   "stars": 99,
@@ -93,11 +93,11 @@
  },
  "github.com/PrincetonUniversity/STELLOPT": {
   "stars": 130,
-  "updated": "2026-12-23"
+  "updated": "2026-12-26"
  },
  "github.com/ProjectTorreyPines/FUSE.jl": {
   "stars": 97,
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "github.com/SmileiPIC/Smilei": {
   "stars": 466,
@@ -121,7 +121,7 @@
  },
  "github.com/ammarhakim/gkylzero": {
   "stars": 123,
-  "updated": "2026-12-25"
+  "updated": "2026-12-27"
  },
  "github.com/ascot4fusion/ascot5": {
   "stars": 64,
@@ -208,7 +208,7 @@
   "updated": "2026-12-22"
  },
  "github.com/google-deepmind/deepmind-research": {
-  "stars": 15399,
+  "stars": 15402,
   "updated": "2026-06-17"
  },
  "github.com/google-deepmind/fusion_surrogates": {
@@ -216,7 +216,7 @@
   "updated": "2026-12-21"
  },
  "github.com/google-deepmind/torax": {
-  "stars": 774,
+  "stars": 775,
   "updated": "2026-12-24"
  },
  "github.com/gyselax/gyselalibxx": {
@@ -237,7 +237,7 @@
  },
  "github.com/hoppe93/SOFT2": {
   "stars": 11,
-  "updated": "2026-04-21"
+  "updated": "2026-12-27"
  },
  "github.com/ianabel/MCTrans": {
   "stars": 7,
@@ -248,8 +248,8 @@
   "updated": "2026-12-26"
  },
  "github.com/idaholab/moose": {
-  "stars": 2456,
-  "updated": "2026-12-26"
+  "stars": 2458,
+  "updated": "2026-12-27"
  },
  "github.com/iterorganization/IMAS-Data-Dictionary": {
   "stars": 73,
@@ -261,7 +261,7 @@
  },
  "github.com/lammps/lammps": {
   "stars": 3179,
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  },
  "github.com/landreman/pyQSC": {
   "stars": 18,
@@ -276,15 +276,15 @@
   "updated": "2025-06-19"
  },
  "github.com/mfem/mfem": {
-  "stars": 2325,
+  "stars": 2326,
   "updated": "2026-12-25"
  },
  "github.com/openfusiontoolkit/OpenFUSIONToolkit": {
-  "stars": 97,
+  "stars": 98,
   "updated": "2026-12-26"
  },
  "github.com/openmc-dev/openmc": {
-  "stars": 1171,
+  "stars": 1172,
   "updated": "2026-12-24"
  },
  "github.com/osiris-code/osiris": {
@@ -308,7 +308,7 @@
   "updated": "2026-02-20"
  },
  "github.com/proximafusion/vmecpp": {
-  "stars": 256,
+  "stars": 257,
   "updated": "2026-12-22"
  },
  "github.com/pyne/pyne": {
