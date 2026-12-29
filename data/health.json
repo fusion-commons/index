@@ -8,7 +8,7 @@
   "updated": "2026-12-21"
  },
  "github.com/BLAST-WarpX/warpx": {
-  "stars": 520,
+  "stars": 521,
   "updated": "2026-12-28"
  },
  "github.com/ComputationalRadiationPhysics/picongpu": {
@@ -49,7 +49,7 @@
  },
  "github.com/LLNL/UEDGE": {
   "stars": 55,
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
  },
  "github.com/MDSplus/mdsplus": {
   "stars": 99,
@@ -73,15 +73,15 @@
  },
  "github.com/PlasmaControl/DESC": {
   "stars": 181,
-  "updated": "2026-12-25"
+  "updated": "2026-12-28"
  },
  "github.com/PlasmaControl/TearingAvoidance": {
   "stars": 6,
   "updated": "2024-03-14"
  },
  "github.com/PlasmaPy/PlasmaPy": {
-  "stars": 730,
-  "updated": "2026-12-24"
+  "stars": 731,
+  "updated": "2026-12-28"
  },
  "github.com/PrincetonUniversity/FOCUS": {
   "stars": 26,
@@ -97,7 +97,7 @@
  },
  "github.com/ProjectTorreyPines/FUSE.jl": {
   "stars": 97,
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
  },
  "github.com/SmileiPIC/Smilei": {
   "stars": 466,
@@ -108,7 +108,7 @@
   "updated": "2026-05-27"
  },
  "github.com/TheodoreWolf/plasmax": {
-  "stars": 1,
+  "stars": 0,
   "updated": "2026-12-08"
  },
  "github.com/ToFuProject/tofu": {
@@ -157,7 +157,7 @@
  },
  "github.com/chalmersplasmatheory/DREAM": {
   "stars": 51,
-  "updated": "2026-12-27"
+  "updated": "2026-12-29"
  },
  "github.com/cherab/core": {
   "stars": 49,
@@ -177,7 +177,7 @@
  },
  "github.com/festim-dev/FESTIM": {
   "stars": 141,
-  "updated": "2026-12-16"
+  "updated": "2026-12-29"
  },
  "github.com/firstlightfusion/mycela": {
   "stars": 0,
@@ -208,7 +208,7 @@
   "updated": "2026-12-22"
  },
  "github.com/google-deepmind/deepmind-research": {
-  "stars": 15405,
+  "stars": 15406,
   "updated": "2026-06-17"
  },
  "github.com/google-deepmind/fusion_surrogates": {
@@ -237,7 +237,7 @@
  },
  "github.com/hoppe93/SOFT2": {
   "stars": 11,
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
  },
  "github.com/ianabel/MCTrans": {
   "stars": 7,
@@ -245,11 +245,11 @@
  },
  "github.com/idaholab/TMAP8": {
   "stars": 41,
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
  },
  "github.com/idaholab/moose": {
-  "stars": 2458,
-  "updated": "2026-12-28"
+  "stars": 2460,
+  "updated": "2026-12-29"
  },
  "github.com/iterorganization/IMAS-Data-Dictionary": {
   "stars": 73,
@@ -260,8 +260,8 @@
   "updated": "2026-12-18"
  },
  "github.com/lammps/lammps": {
-  "stars": 3180,
-  "updated": "2026-12-28"
+  "stars": 3183,
+  "updated": "2026-12-29"
  },
  "github.com/landreman/pyQSC": {
   "stars": 18,
@@ -276,12 +276,12 @@
   "updated": "2025-06-19"
  },
  "github.com/mfem/mfem": {
-  "stars": 2326,
-  "updated": "2026-12-27"
+  "stars": 2328,
+  "updated": "2026-12-29"
  },
  "github.com/openfusiontoolkit/OpenFUSIONToolkit": {
   "stars": 98,
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
  },
  "github.com/openmc-dev/openmc": {
   "stars": 1172,
@@ -309,7 +309,7 @@
  },
  "github.com/proximafusion/vmecpp": {
   "stars": 257,
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
  },
  "github.com/pyne/pyne": {
   "stars": 322,
